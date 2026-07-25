@@ -1,0 +1,13 @@
+{
+  "name": "tiny-bridge",
+  "version": "1.0.0",
+  "description": "Tiny proxy bridge to reach Uzbek APIs via local IP + ngrok",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "http-proxy-middleware": "^3.0.0"
+  }
+}
